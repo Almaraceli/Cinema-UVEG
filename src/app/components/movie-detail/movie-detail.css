@@ -1,0 +1,89 @@
+:host {
+
+display:block;
+background:#0f172a;
+min-height:100vh;
+padding:40px;
+
+}
+
+
+.detail-container {
+
+max-width:1000px;
+margin:auto;
+background:#1e293b;
+padding:35px;
+border-radius:25px;
+box-shadow:0 20px 40px rgba(0,0,0,.5);
+
+}
+
+
+.detail-container h1 {
+
+color:white;
+text-align:center;
+font-size:40px;
+margin-bottom:30px;
+
+}
+
+
+.detail-content {
+
+display:flex;
+gap:40px;
+
+}
+
+
+.poster {
+
+width:320px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.5);
+
+}
+
+
+.info {
+
+color:white;
+font-size:18px;
+
+}
+
+
+.info h2,
+.info h3 {
+
+color:#facc15;
+
+}
+
+
+.overview {
+
+line-height:1.7;
+text-align:justify;
+
+}
+
+
+@media(max-width:768px){
+
+.detail-content{
+
+flex-direction:column;
+align-items:center;
+
+}
+
+.poster{
+
+width:250px;
+
+}
+
+}

@@ -1,0 +1,30 @@
+<div class="detail-container" *ngIf="movie">
+
+  <img
+    class="poster"
+    [src]="'https://image.tmdb.org/t/p/w500' + movie.poster_path"
+    [alt]="movie.title">
+
+  <div class="info">
+
+    <h1>{{ movie.title }}</h1>
+
+    <p><strong>⭐ Calificación:</strong> {{ movie.vote_average }}</p>
+
+    <p><strong>📅 Estreno:</strong> {{ movie.release_date }}</p>
+
+    <p><strong>⏱ Duración:</strong> {{ movie.runtime }} minutos</p>
+
+    <p><strong>🔥 Popularidad:</strong> {{ movie.popularity }}</p>
+
+    <h3>Sinopsis</h3>
+
+    <p>{{ movie.overview }}</p>
+
+    <button routerLink="/">
+      ← Volver al catálogo
+    </button>
+
+  </div>
+
+</div>

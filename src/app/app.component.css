@@ -1,0 +1,23 @@
+.header-cinema {
+  background: black;
+  padding: 40px;
+  text-align: center;
+}
+
+
+.logo {
+  color: white;
+  font-size: 50px;
+  font-weight: bold;
+}
+
+
+.logo strong {
+  color: red;
+}
+
+
+.header-cinema p {
+  color: white;
+  font-size: 20px;
+}
